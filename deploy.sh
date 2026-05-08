@@ -249,6 +249,8 @@ python3 -c "import yfinance"                2>/dev/null || MISSING+=("yfinance")
 python3 -c "import pandas"                  2>/dev/null || MISSING+=("pandas")
 python3 -c "import numpy"                   2>/dev/null || MISSING+=("numpy")
 python3 -c "import scipy"                   2>/dev/null || MISSING+=("scipy")
+python3 -c "import pydantic"                2>/dev/null || MISSING+=("pydantic")
+python3 -c "import pydantic_settings"       2>/dev/null || MISSING+=("pydantic-settings")
 
 if [[ "$MODE" == "paper" ]]; then
     python3 -c "import dotenv"   2>/dev/null || MISSING+=("python-dotenv")
